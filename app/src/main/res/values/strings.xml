@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Digital Stethoscope</string>
+    <string name="widget_title">DS Monitor</string>
+    <string name="channel_alerts_name">Leak Alerts</string>
+    <string name="channel_alerts_desc">Critical leak and pressure alerts</string>
+    <string name="channel_mqtt_name">MQTT Status</string>
+    <string name="channel_mqtt_desc">MQTT broker connection status</string>
+</resources>
